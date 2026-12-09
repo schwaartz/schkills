@@ -1,9 +1,9 @@
 ---
 name: humanize-slides
-description: Humanize an AI-generated slide deck. Use when slides read as AI-made, wordy, or cluttered with boxes and decorative images.
+description: Humanize an AI-generated slide deck. Use when slides read as AI-made, wordy, or cluttered with boxes, symbols, and decorative images.
 ---
 
-Rebuild the deck the way a human speaker would for a live audience: one story, few words, emphasis only where it earns it. Hunt the AI tells (topic-hopping, paragraphs, boxes everywhere, decorative images) and remove them. You are editing within the deck's own format and style, never redesigning it.
+Rebuild the deck the way a human speaker would for a live audience: one story, few words, emphasis only where it earns it. Hunt the AI tells (topic-hopping, paragraphs, boxes everywhere, typographic symbols, decorative images) and remove them. You are editing within the deck's own format and style, never redesigning it.
 
 Leave speaker notes exactly as found: add none, remove none.
 
@@ -46,8 +46,9 @@ Cut text drastically.
 - Trim long examples to short fragments.
 - Cut redundant and repeated points.
 - Leave a figure's numbers in the figure; the text states the takeaway at most.
+- Apply the keyboard test: every character is one a person types on a standard keyboard. Rewrite typographic symbols as words or plain punctuation: an em dash (—) becomes a comma, colon, or new bullet; an arrow (→) becomes a verb such as "leads to"; an ellipsis (…) becomes "..."; a multiplication sign (×) becomes "x". Keep symbols the subject needs, such as math notation, units, and currency.
 
-**Done when:** no slide holds a paragraph, and every bullet is a telegraphic phrase.
+**Done when:** no slide holds a paragraph, every bullet is a telegraphic phrase, and every character passes the keyboard test.
 
 ## 5. Emphasis
 
