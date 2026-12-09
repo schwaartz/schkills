@@ -1,78 +1,71 @@
 ---
 name: humanize-slides
-description: Make AI-generated slides more human-friendly.
+description: Humanize an AI-generated slide deck. Use when slides read as AI-made, wordy, or cluttered with boxes and decorative images.
 ---
 
-# Content Decisions
+Rebuild the deck the way a human speaker would for a live audience: one story, few words, emphasis only where it earns it. Hunt the AI tells (topic-hopping, paragraphs, boxes everywhere, decorative images) and remove them. You are editing within the deck's own format and style, never redesigning it.
 
-## Style
+Leave speaker notes exactly as found: add none, remove none.
 
-Stay true to the original style and make consistent design choices.
+Work through the steps in order. Each ends on a **Done when** line; the step is finished only when that holds for every slide.
 
-- Do not impose a new style. Keep the original colors, fonts, and conventions.
-- Use consistent formatting for titles, subtitles, body text, lists, tables, cards, and other elements.
-- Use consistent colors for text, backgrounds, and accents.
-- Use a consistent set of font sizes for titles, subtitles, body text, and small text.
+## 1. Copy
 
-## Emphasis
+Copy the deck and edit only the copy.
 
-Cards, or boxes, are overused in AI-generated slides, bold text too. Use emphasis sparingly.
+**Done when:** a working copy exists and the original file is untouched.
 
-- Box key points, or important sentences.
-- Do not box bullet lists.
-- You may box quotes. In such cases, italicize the text, and add a source if the quote it not original.
+## 2. Story
 
-## Text Volume
+AI decks hop from topic to topic; a speaker tells one story. Write an outline, one line per slide: who the audience is, what they need to know, and the order in which it clicks. Then reshape the deck to match it:
 
-AI-generated slides are often too wordy. Reduce text volume drastically.
+- Remove off-topic slides.
+- Reorder slides, or add a bridging slide, wherever the story jumps.
+- Fold a necessary tangent into a sidebar or footnote on the slide it interrupts.
 
-- Paragraphs or filled cards should be broken up into plain bullets.
-- Trim long examples into short fragments.
-- Remove redundant or repetitive information.
-- Do not copy numbers or data from figures into the text.
-- Employ telegraphic style for bullets: use short phrases, not full sentences.
+**Done when:** every remaining slide has its line in the outline, and the outline reads as one continuous story.
 
-## Images
+## 3. Style
 
-AI-generated slides tend to contain too many words. Images are often a better alternative.
+Record the deck's colors, fonts, font sizes, and conventions, then bring every slide in line with them. Keep the original look; the goal is consistency.
 
-- Do not use images as decoration. Use them as a replacement for text, to illustrate a point more quickly.
-- Graphs and charts don't need a full explanation. They can simply be reference material.
-- Icons should not be used as decoration, but to replace text that would otherwise be used to describe a concept.
-- Use familiar visuals where possible. A screenshot of a familiar interface is better than a generic illustration.
+Give each of these one treatment across the deck:
 
-## Speaker Notes
+- Text levels: titles, subtitles, body, small text, each with its own fixed font size.
+- Elements: lists, tables, cards, and the like.
+- Colors: text, backgrounds, accents.
 
-AI-generated slides often come with speaker notes explaining the content. Humans don't tend to do this.
+**Done when:** every element type has a single treatment on every slide, taken from the original.
 
-- Do not add new speaker notes to any slides.
-- Do not remove speaker notes that are already there.
+## 4. Text
 
-## Tell a Story
+Cut text drastically.
 
-AI-generated slides often lack a narrative, jumping from one topic to another. Humans tend to tell a story, that weaves ideas together.
+- Break paragraphs and filled cards into plain bullets.
+- Write bullets telegraphically: short phrases, not sentences.
+- Trim long examples to short fragments.
+- Cut redundant and repeated points.
+- Leave a figure's numbers in the figure; the text states the takeaway at most.
 
-- Think of the audience and what they need to know, and in what order for things to click.
-- Keep the story simple, and note down necessary interruptions as small sidebars or footnotes.
+**Done when:** no slide holds a paragraph, and every bullet is a telegraphic phrase.
 
-# Steps
+## 5. Emphasis
 
-1. **Keep the original slides safe.** Make a copy of the original slides to work with.
+Boxes (cards) and bold are the commonest AI tells. Each one marks a slide's key point, and only that.
 
-2. Identify the overarching **story** of the original slides. Note the main points and the order in which they are presented.
-3. Identify slides that are **off-topic** and identify opportunities to **reorder or add slides** to make the story flow better.
-4. Remove the **off-topic slides** and **reorder or add slides** to make the story flow better.
+- Box a key point or an important sentence. Bullet lists stay unboxed.
+- A quote may be boxed: italicize it, and cite its source unless it is original.
+- Bold only the words a listener must catch.
 
-5. Identify the **style** of the original slides. Note the colors, fonts, and conventions used.
-6. Correct any **style inconsistencies** in the original slides. Make sure that all slides follow the same style.
+**Done when:** every box and every bolded phrase marks a key point; everything else is plain.
 
-7. Identify the **emphasis** used in the original slides. Note which elements are boxed, bolded, or italicized.
-8. Correct any **emphasis inconsistencies** in the original slides and make sure that emphasis is used **sparingly**.
+## 6. Images
 
-9. Identify the **text volume** of the original slides. Note which slides are too wordy and which slides are already concise.
-10. Reduce the **text volume** of the original slides.
+Every image replaces text; none is decoration.
 
-11. Identify the **images** used in the original slides. Note which images are decorative and which images are informative.
-12. Remove any **decorative images** from the original slides.
-13. Identify slides where there is opportunity to **replace text with images**.
-14. Replace text with images where appropriate.
+- Remove decorative images and icons.
+- Where a picture makes the point faster, swap the text for an image, or a concept's description for an icon.
+- Prefer familiar visuals: a screenshot of a known interface beats a generic illustration.
+- Let charts and graphs stand as reference material, without a full explanation.
+
+**Done when:** every image on every slide stands in for text the slide would otherwise need.
