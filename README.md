@@ -1,4 +1,4 @@
-# Schkils
+# Schkills
 
 A repository for my agent skills.
 
