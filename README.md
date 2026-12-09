@@ -1,2 +1,3 @@
-# schkils
-A repository for my agent skills
+# Schkils
+
+A repository for my agent skills.
