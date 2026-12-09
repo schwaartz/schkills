@@ -70,3 +70,16 @@ Every image replaces text; none is decoration.
 - Let charts and graphs stand as reference material, without a full explanation.
 
 **Done when:** every image on every slide stands in for text the slide would otherwise need.
+
+## 7. Critique
+
+So far you have edited content. Now look at the result the way the audience will see it: render every slide to an image and inspect each one with a designer's critical eye.
+
+- Crowding: elements too close together, text touching edges or overflowing its box.
+- Emptiness: large blank areas, content huddled in one corner.
+- Alignment: elements that almost line up, margins and spacing that shift from slide to slide.
+- Layout: content that would read better rearranged, split across two slides, or merged with a neighbour.
+
+Fix what you find within the deck's style from step 3, then render again and repeat. If you split or merge slides, update their lines in the outline.
+
+**Done when:** a full pass over freshly rendered slides finds nothing left to fix.
